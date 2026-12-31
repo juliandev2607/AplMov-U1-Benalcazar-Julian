@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="mesaya_primary">#B45309</color>
+    <color name="mesaya_primary_dark">#92400E</color>
+    <color name="mesaya_on_primary">#FFFFFF</color>
+    <color name="mesaya_background">#FFFBEB</color>
+    <color name="mesaya_surface">#FFFFFF</color>
+    <color name="mesaya_text_primary">#1C1917</color>
+    <color name="mesaya_text_secondary">#57534E</color>
+    <color name="mesaya_status_active">#15803D</color>
+    <color name="mesaya_status_cancelled">#B91C1C</color>
+    <color name="mesaya_banner_ok_bg">#DCFCE7</color>
+    <color name="mesaya_banner_error_bg">#FEE2E2</color>
+</resources>

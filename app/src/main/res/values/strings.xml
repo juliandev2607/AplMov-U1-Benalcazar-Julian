@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MesaYa</string>
+    <string name="titulo_principal">MesaYa — Reservas de Mesas</string>
+    <string name="subtitulo_arquitectura">Arquitectura en capas + MVVM (StateFlow)</string>
+    <string name="hint_cliente">Nombre del cliente</string>
+    <string name="hint_personas">Personas (1-12)</string>
+    <string name="hint_horas">Horas de anticipación</string>
+    <string name="btn_crear_reserva">Crear reserva</string>
+    <string name="btn_cancelar">Cancelar</string>
+    <string name="titulo_lista_reservas">Reservas registradas</string>
+    <string name="lista_vacia">No existen reservas registradas.</string>
+</resources>
