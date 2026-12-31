@@ -70,13 +70,13 @@ class MainActivity : AppCompatActivity() {
             val personas = binding.etPersonas.text?.toString()?.toIntOrNull() ?: 0
             val horas = binding.etHorasAnticipacion.text?.toString()?.toIntOrNull() ?: 0
 
-            viewModel.crearReserva(
+            val creada = viewModel.crearReserva(
                 cliente = cliente,
                 numeroPersonas = personas,
                 horasAnticipacion = horas
             )
 
-            if (cliente.isNotBlank() && personas in 1..12 && horas >= 1) {
+            if (creada) {
                 binding.etCliente.text?.clear()
             }
         }

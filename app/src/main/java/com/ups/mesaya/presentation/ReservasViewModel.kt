@@ -35,7 +35,7 @@ class ReservasViewModel(
         }
     }
 
-    fun crearReserva(cliente: String, numeroPersonas: Int, horasAnticipacion: Int) {
+    fun crearReserva(cliente: String, numeroPersonas: Int, horasAnticipacion: Int): Boolean {
         val nombreLimpio = cliente.trim()
         if (nombreLimpio.isEmpty()) {
             _uiState.update {
@@ -44,7 +44,7 @@ class ReservasViewModel(
                     esError = true
                 )
             }
-            return
+            return false
         }
         if (numeroPersonas !in 1..12) {
             _uiState.update {
@@ -53,7 +53,7 @@ class ReservasViewModel(
                     esError = true
                 )
             }
-            return
+            return false
         }
         if (horasAnticipacion < 1) {
             _uiState.update {
@@ -62,7 +62,7 @@ class ReservasViewModel(
                     esError = true
                 )
             }
-            return
+            return false
         }
 
         val fechaHoraEpochMillis = ahoraProvider() + horasAnticipacion * UNA_HORA_EN_MILLIS
@@ -82,6 +82,7 @@ class ReservasViewModel(
                 esError = false
             )
         }
+        return true
     }
 
     fun cancelarReserva(reservaId: String) {
